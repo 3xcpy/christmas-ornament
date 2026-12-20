@@ -1,4 +1,4 @@
-# christmas-ornament
+# LED Christmas Ornament PCB
 ![3D View](3dview.png)
 This is a christmas tree ornament made for HackClub Advent day 6.
 
